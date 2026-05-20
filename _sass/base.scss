@@ -216,13 +216,14 @@ li {
 }
 
 
-.homepage-header {
-  
+.hero {
+  text-align: center;;
 }
 
 .logo img {
   max-height:100px;
-  width:auto;
+  width:100%;
+  margin:0 auto;
 }
 
 .button-cta {
@@ -231,7 +232,7 @@ li {
   background-color: white;
   border:2px solid var(--color-secondary);
   color:var(--color-primary);
-  padding:1.2em 1em;
+  padding:1em 0.8em;
   text-decoration: none;
   margin-top:2em 0;
   display:inline-block;
@@ -397,6 +398,38 @@ li {
   font-family: var(--font-family-sans);
 }
 
+.bio {
+  background-color: white;
+  border:2px solid var(--color-primary);
+  border-radius: 0.9em;
+}
+
+.certification-entry {
+  background-color: #f5f5ed;
+  height:100%;
+  border-radius: 0.9em;
+  padding:1em 1em;
+}
+
+.certification-entry P {
+  margin-bottom: 0;
+  font-family: var(--font-family-serif);
+  font-size: 0.9em;
+  font-style: italic;
+}
+
+
+.website-footer {
+  background-color: var(--color-primary);
+  color:white;
+  text-align: center;
+  padding: 1em 0;
+}
+
+.website-footer h2, .website-footer p {
+  color:white;
+}
+
 @media (max-width: 650px) {
   h1 {
     font-size: var(--font-size-4);
@@ -413,7 +446,17 @@ li {
 .logo img {
   max-height:70px;
   width:auto;
+  margin-left:0;
 }
+
+.logo {
+  margin-left:0;
+  left:0;
+  display:block;
+}
+
+.hero {
+  text-align: left; }
 }
 
 
