@@ -10,7 +10,7 @@ title: Light & Light Academy
             <div class="mt-5 mb-5"><h1>Don't fix the <em>symptoms</em>.<br>Rebuild the <em>system</em>.</h1></div>
             <div class="col-md-7 mx-auto">
                     <p class="large-text">Light & Light Academy exists for people who are done with half-measures. We dive into every dimension of <em>you</em>, from your career to your relationships, finances, health and inner life and we make a full reboot. Not one problem at a time. <strong>All of it, at once, from the root.</strong></p>
-                    <a href="" class="button-cta my-3">I'm ready to do the real work</a>
+                    <a href="https://forms.gle/K2VRgMPWYKp2dN3s5" target="_blank" class="button-cta my-3">I'm ready to do the real work</a>
                     <ul class="my-4 text-muted">
                     <li class="mb-2"><span class="material-symbols-outlined" style="vertical-align: top">cognition_2</span> Researched counseling methods for unconventional growth. </li>
                     <li class="mb-2"><span class="material-symbols-outlined" style="vertical-align: top">chair</span> Sessions in-person or online.</li>
@@ -229,7 +229,7 @@ title: Light & Light Academy
             <h2 class="mb-5">This is the work most people keep postponing...</h2>
             <p>...because they don't know there's a way to do it all at once, with depth, with speed, and with support that sees the whole picture.</p>
             <p>If you've been waiting for a sign, this is a pretty good one.</p>
-            <p><a href="" class="button-cta my-3">Book a call</a></p>
+            <p><a href="https://forms.gle/K2VRgMPWYKp2dN3s5" class="button-cta my-3" target="_blank">Book a call</a></p>
             <p>It’s 20 minutes. <strong>It might change quite a lot.</strong></p>
         </div>
     </div>
